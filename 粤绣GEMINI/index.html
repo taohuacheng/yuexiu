@@ -1,0 +1,433 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>岭南瑰宝 - 粤绣</title>
+    <style>
+        /* --- CSS 样式部分 --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+	min-width: 1200px;
+	margin: 0 auto;
+	font-size: 14px;
+	background: #fff;
+	text-align: justify;
+	color: #000;
+	font-family: "Microsoft YaHei", sans-serif;
+	background-image: url(images/%E8%83%8C%E6%99%AF.png);
+}
+        h1, h2, h3, h4 { font-weight: 500; }
+        img { border: none; display: block; width: 100%; object-fit: cover; }
+        a { cursor: pointer; color: #000; text-decoration: none; outline: none; transition: all 0.3s; }
+        a:hover { color: #A52A2A; }
+        ul { list-style-type: none; }
+        .lt { float: left; }
+        .rt { float: right; }
+        div.clear { font: 0px Arial; line-height: 0; height: 0; overflow: hidden; clear: both; }
+        .clearfix:after { content: ""; display: block; clear: both; visibility: hidden; line-height: 0; height: 0; }
+
+        /* 公用布局 */
+        .main { width: 1200px; margin: 0 auto; }
+        .banner1 img { width: 100%; height: 500px; display: block; object-fit: cover; }
+        .head1 { width: 100%; }
+        .nav { width: 100%; height: 60px; background-color: #000000; }
+        .nav ul li { width: 16.6%; float: left; height: 60px; }
+        .nav ul li a { display: block; line-height: 60px; text-align: center; color: #FFFFFF; font-size: 20px; }
+        .nav ul li a:hover, .nav ul li a.active { color: #fff; background-color: #A52A2A; }
+
+        /* 首页内容 */
+        .centen1 { margin: 30px 0; }
+        .centen1 h3 { font-size: 22px; height: 45px; background-color: #A52A2A; color: #FFFFFF; line-height: 45px; padding-left: 20px; }
+        .centen1 ul li { width: 25%; float: left; padding: 20px; box-sizing: border-box; }
+        .centen1 ul li img { width: 100%; height: 250px; margin-bottom: 15px; }
+        .centen1 ul li h4 { text-align: center; margin: 10px 0; font-size: 20px; font-weight: bold; color: #A52A2A; }
+        .centen1 ul li p { font-size: 14px; line-height: 24px; color: #666; }
+
+        .pic1 { margin: 20px 0; }
+        .pic1 h3 { font-size: 22px; height: 45px; background-color: #000000; color: #FFFFFF; line-height: 45px; padding-left: 20px; }
+        .pic1 ul li { width: 33.33%; float: left; padding: 10px; box-sizing: border-box; margin-top: 10px; }
+        .pic1 ul li img { width: 100%; height: 260px; transition: transform 0.3s; }
+        .pic1 ul li img:hover { transform: scale(1.02); }
+
+        /* 页脚 */
+        .foter { background-color: #000000; color: #FFFFFF; height: 80px; margin-top: 40px; }
+        .foter1 p { text-align: center; line-height: 80px; font-size: 16px; }
+
+        /* 二级页面通用 */
+        .biaoti { display: inline-block; background: #A52A2A; color: #fff; margin: 20px 0; border-radius: 5px; padding: 0 20px; }
+        .biaoti h3 { padding: 10px 0; font-size: 18px; }
+
+        /* 工艺特点页 */
+        .texty { padding: 20px; background: #f9f9f9; margin-bottom: 30px; }
+        .texty h1 { margin-bottom: 20px; color: #A52A2A; }
+        .texty p { font-size: 16px; line-height: 30px; text-indent: 2em; }
+        .video { width: 40%; float: left; padding-right: 20px; }
+        .video img { width: 100%; height: auto; }
+        .text-right { width: 60%; float: left; }
+        
+        .con_2 ul li { width: 33.33%; float: left; padding: 0 15px; }
+        .con_2 ul li > div { border: 1px solid #eee; padding: 15px; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); min-height: 480px;}
+        .con_2 h3 { text-align: center; margin: 15px 0; color: #333; font-weight: bold; }
+        .con_2 p { font-size: 14px; color: #666; line-height: 24px; margin-top: 10px; }
+        .con_2 img { height: 220px; }
+
+        .con_3 ul li { width: 50%; float: left; padding: 20px; }
+        .con_3 ul li .img { width: 40%; float: left; }
+        .con_3 ul li .wenzi { width: 60%; float: left; padding-left: 20px; }
+        .con_3 p { font-size: 14px; line-height: 24px; color: #555; }
+
+        /* 创新页 */
+        .qicai1 .neirong ul li { margin-bottom: 40px; border-bottom: 1px dashed #ddd; padding-bottom: 30px; }
+        .qicai1 .neirong ul li .left { width: 30%; float: left; }
+        .qicai1 .neirong ul li .left img { width: 100%; height: 240px; border-radius: 4px; }
+        .qicai1 .neirong ul li .right { width: 70%; float: left; padding-left: 30px; }
+        .qicai1 .neirong ul li .right h4 { font-size: 24px; color: #A52A2A; margin-bottom: 15px; }
+        .qicai1 .neirong ul li .right p { font-size: 16px; line-height: 30px; color: #444; }
+
+        /* 传承页 */
+        .ly1, .ly2 { margin-top: 40px; display: flex; align-items: center; }
+        .ly1 .left, .ly2 .right { width: 45%; float: left; }
+        .ly1 .right, .ly2 .left { width: 55%; float: left; padding: 0 40px; }
+        .ly1 h3, .ly2 h3 { font-size: 26px; color: #A52A2A; margin-bottom: 20px; border-left: 5px solid #000; padding-left: 15px; }
+        .ly1 p, .ly2 p { font-size: 16px; line-height: 32px; color: #333; }
+        .ly1 img, .ly2 img { width: 100%; border-radius: 5px; box-shadow: 5px 5px 15px rgba(0,0,0,0.1); }
+
+        /* 注册登录 */
+        .san { padding: 60px 0; background: url('https://placehold.co/1200x800/EEE/CCC?text=Background') no-repeat center; background-size: cover; }
+        .zhuce { width: 500px; margin: 0 auto; background-color: rgba(255,255,255,0.95); padding: 40px; border-radius: 8px; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+        .zhuce h4 { text-align: center; font-size: 24px; margin-bottom: 30px; color: #A52A2A; }
+        .zhuce form label { display: block; margin-top: 15px; font-size: 16px; font-weight: bold; }
+        .zhuce form input[type="text"], 
+        .zhuce form input[type="password"],
+        .zhuce form input[type="id"] { width: 100%; height: 40px; margin-top: 8px; border: 1px solid #ccc; padding: 0 10px; border-radius: 4px; }
+        .zhuce form .sousuo { text-align: center; margin-top: 30px; }
+        .zhuce form .sousuo input { width: 100%; height: 45px; background: #A52A2A; color: #fff; border: none; font-size: 18px; border-radius: 4px; cursor: pointer; }
+        .zhuce form .sousuo input:hover { background: #8B0000; }
+        
+        /* 页面切换动画 */
+        .page-section { display: none; animation: fadeIn 0.5s; }
+        .page-section.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+
+<body>
+
+    <!-- 顶部 Banner -->
+    <div class="banner">
+        <div class="main">
+            <div class="banner1"><a href="video/以针入画.mp4"><img src="images/banner.jpg" width="1920" height="700"></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <div class="head">
+        <div class="main">
+            <div class="head1">
+                <div class="nav">
+                    <ul>
+                        <!-- 注意：这里使用 onclick 事件来切换页面，而不是 href 跳转 -->
+                        <li><a href="index.html" class="active" id="nav-index" onclick="switchPage('index')">首页</a></li>
+                        <li><a href="工艺特点.html" id="nav-er" onclick="switchPage('er')">工艺特点</a></li>
+                        <li><a href="粤绣创新.html" id="nav-san" onclick="switchPage('san')">粤绣创新</a></li>
+                        <li><a href="粤绣传承.html" id="nav-si" onclick="switchPage('si')">粤绣传承</a></li>
+                        <li><a href="注册.html" id="nav-wu" onclick="switchPage('wu')">注册</a></li>
+                        <li><a href="登录.html" id="nav-liu" onclick="switchPage('liu')">登录</a></li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页面内容容器 -->
+    
+    <!-- 1. 首页 (Index) 内容 -->
+    <div id="page-index" class="page-section active">
+        <div class="centen">
+            <div class="main">
+                <div class="centen1">
+                    <h3>粤绣·名扬天下</h3>
+                    <ul>
+                        <li><a href="images/广绣.jpg"><img src="images/广绣.jpg" width="391" height="374"></a>
+                            <h4>广绣</h4>
+                            <p>广绣是以广州为中心的珠江三角洲民间刺绣工艺的总称。它以构图饱满、形象传神、纹理清晰、色泽富丽、针法多变、善留水路为主要特点。广绣题材广泛，尤以荔枝、红棉、孔雀、百鸟等岭南风物最为著名。</p>
+                        </li>
+                        <li><a href="images/潮绣.jpg"><img src="images/潮绣.jpg" width="391" height="374"></a>
+                            <h4>潮绣</h4>
+                            <p>潮绣发源于潮汕地区，以金碧辉煌、粗犷雄浑著称。潮绣最大的特点是“垫高绣”，即在绣面上用棉絮等垫高图案，使其产生浮雕般的立体感。其“金银线垫绣”技法独步天下，常用于庙堂装饰和戏服。</p>
+                        </li>
+                        <li><a href="images/珠绣.jpg"><img src="images/珠绣.jpg" width="391" height="374"></a>
+                            <h4>珠绣</h4>
+                            <p>作为粤绣的新品种，珠绣利用闪亮的珠片、玻璃珠等材料，结合传统刺绣针法，创造出璀璨夺目的艺术效果。珠绣在晚礼服、手袋等现代时尚领域应用广泛，极具现代审美价值。</p>
+                        </li>
+                        <li><a href="images/历史地位.jpg"><img src="images/历史地位.jpg" width="391" height="374"></a>
+                            <h4>历史地位</h4>
+                            <p>粤绣与苏绣、湘绣、蜀绣并称“中国四大名绣”。唐代《杜阳杂编》已有记载。明清时期，粤绣通过海上丝绸之路大量出口欧洲，被西方学者誉为“中国给西方的礼物”，对西方服饰审美产生了深远影响。</p>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="pic">
+            <div class="main">
+                <div class="pic1">
+                    <h3>精品展示</h3>
+                    <ul>
+                        <li><a href="images/精品1.jpg"><img src="images/精品1.jpg" width="579" height="400"></a></li>
+                        <li><a href="images/精品2.jpg"><img src="images/精品2.jpg" width="579" height="400"></a></li>
+                        <li><a href="images/精品3.jpg"><img src="images/精品3.jpg" width="579" height="400"></a></li>
+                        <li><a href="images/精品4.jpg"><img src="images/精品4.jpg" width="579" height="400"></a></li>
+                        <li><a href="images/精品5.jpg"><img src="images/精品5.jpg" width="579" height="400"></a></li>
+                        <li><a href="images/精品6.jpg"><img src="images/精品6.jpg" width="579" height="400"></a></li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. 工艺特点 (er) 内容 -->
+    <div id="page-er" class="page-section">
+        <div class="main">
+            <div class="biaoti">
+                <h3>工艺综述</h3>
+            </div>
+            <div class="con_1">
+                <div class="texty">
+                    <div class="video lt">
+                        <img src="https://placehold.co/600x400?text=工匠精神+Craftsmanship" alt="工艺">
+                    </div>
+                    <div class="text-right rt">
+                        <h1>粤绣独特的艺术风格</h1>
+                        <p>粤绣在长期的发展过程中，形成了一套严谨而独特的艺术风格。它不拘泥于真丝材料，孔雀羽毛、马尾缠绒等均可入绣。在技法上，粤绣讲究“针程均匀、针脚整齐”，最为人称道的是其“留水路”的技法，即在花纹轮廓间留出细微的空隙，使图案层次分明，醒目立体。</p>
+                        <p>粤绣用色浓艳，对比强烈，装饰性极强。它善于利用原色和复色之间的对比，产生红绿相间、金碧辉煌的视觉冲击力，正如古人所云：“铺针细于毫芒，下笔不忘规矩”。</p>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </div>
+            
+            <div class="biaoti">
+                <h3>核心技艺</h3>
+            </div>
+            <div class="con_2">
+                <ul class="clearfix">
+                    <li>
+                        <div>
+                            <h3>构图饱满，繁而不乱</h3>
+                            <img src="https://placehold.co/300x200?text=构图饱满" alt="构图">
+                            <p>粤绣在构图上追求“满”，画面往往铺得满满当当，少有空隙。这种繁复的构图不仅不显杂乱，反而营造出一种热闹、喜庆、富丽堂皇的氛围，极具岭南民俗特色。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h3>金银垫绣，立体浮雕</h3>
+                            <img src="https://placehold.co/300x200?text=金银垫绣" alt="立体">
+                            <p>这是潮绣的独门绝技。绣工先用棉絮或纸钉将图案垫高，再用金银线铺盖其上。绣出的龙凤麟狮仿佛要从布面上飞跃而出，具有强烈的浮雕质感和视觉震撼力。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div>
+                            <h3>色彩浓烈，对比鲜明</h3>
+                            <img src="https://placehold.co/300x200?text=色彩浓烈" alt="色彩">
+                            <p>粤绣用色大胆，喜用红、绿、金、黄等高饱和度颜色。通过冷暖色调的强烈对比（如红绿搭配），使绣品在阳光下光彩夺目，远观极其醒目，近看又不失细腻。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. 刺绣创新 (san) 内容 -->
+    <div id="page-san" class="page-section">
+        <div class="main">
+            <div class="qicai1">
+                <div class="biaoti">
+                    <h3>粤绣的现代创新</h3>
+                </div>
+                <div class="neirong">
+                    <ul>
+                        <li>
+                            <div class="left">
+                                <img src="https://placehold.co/300x300?text=时尚跨界+Fashion" alt="时尚">
+                            </div>
+                            <div class="right">
+                                <h4>1、非遗+时尚：高定礼服</h4>
+                                <p>新一代粤绣传承人正在将古老的刺绣技艺搬上国际时尚舞台。设计师将广绣元素融入现代晚礼服、婚纱（裙褂）设计中，让传统的手工刺绣成为奢侈品的象征。精美的金银线绣与现代剪裁结合，焕发出全新的生命力。</p>
+                            </div>
+                            <div class="clear"></div>
+                        </li>
+
+                        <li>
+                            <div class="left">
+                                <img src="https://placehold.co/300x300?text=文创产品+Creative" alt="文创">
+                            </div>
+                            <div class="right">
+                                <h4>2、生活美学：文创周边</h4>
+                                <p>为了让粤绣走进寻常百姓家，艺术家们开发了各类文创产品，如绣花手袋、丝巾、团扇、手机壳甚至车载挂件。这些小巧精致的绣品保留了粤绣的技艺核心，又兼具实用性，深受年轻人喜爱。</p>
+                            </div>
+                            <div class="clear"></div>
+                        </li>
+
+                        <li>
+                            <div class="left">
+                                <img src="https://placehold.co/300x300?text=装饰艺术+Art" alt="艺术">
+                            </div>
+                            <div class="right">
+                                <h4>3、软装艺术：现代家居</h4>
+                                <p>传统的挂屏形式被改良为符合现代家居风格的装饰画。题材上不再局限于传统的龙凤花鸟，而是引入了抽象几何、现代风景插画等元素，使粤绣能完美融入简约、北欧等现代装修风格中。</p>
+                            </div>
+                            <div class="clear"></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. 刺绣传承 (si) 内容 -->
+    <div id="page-si" class="page-section">
+        <div class="main">
+            <div class="biaoti">
+                <h3>历史的足迹</h3>
+            </div>
+            <div class="ly">
+                <div class="ly1">
+                    <div class="left">
+                        <img src="https://placehold.co/500x350?text=唐代起源+Tang+Dynasty" alt="起源">
+                    </div>
+                    <div class="right">
+                        <h3>起源：卢眉娘的传说</h3>
+                        <p>粤绣历史悠久，最早可追溯至唐代。据唐代苏颚《杜阳杂编》记载，南海（今广州番禺）少女卢眉娘“工巧无比，能于尺绢绣《法华经》七卷”。这标志着早在唐代，岭南地区的刺绣工艺已达到极高的水平。唐玄宗时期，岭南节度使进献的刺绣更令杨贵妃爱不释手。</p>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+
+                <div class="ly2">
+                    <div class="left">
+                        <h3>辉煌：海上丝路的外销传奇</h3>
+                        <p>明清时期是粤绣的鼎盛期。借助广州“一口通商”的优势，粤绣大量出口西方。那时的欧洲贵族以拥有一件“中国刺绣”披肩为荣。为了适应西方审美，广绣艺人吸收了西洋油画的透视和光影原理，创造了独具一格的“中西合璧”风格。</p>
+                    </div>
+                    <div class="right">
+                        <img src="https://placehold.co/500x350?text=外销辉煌+Export+History" alt="外销">
+                    </div>
+                    <div class="clear"></div>
+                </div>
+
+                <div class="ly1">
+                    <div class="left">
+                        <img src="https://placehold.co/500x350?text=大师传承+Master" alt="传承">
+                    </div>
+                    <div class="right">
+                        <h3>现状：非遗保护与大师辈出</h3>
+                        <p>2006年，粤绣（广绣、潮绣）入选第一批国家级非物质文化遗产名录。如今，以陈少芳、林智成等为代表的国家级传承人正在不遗余力地授徒传艺。广州美术学院等高校也开设了相关课程，让年轻学子接过来手中的针线，确保这门千年技艺不断层。</p>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. 注册 (wu) 内容 -->
+    <div id="page-wu" class="page-section">
+        <div class="san">
+            <div class="main">
+                <div class="san1">
+                    <div class="zhuce">
+                        <!-- 这里的 onsubmit 阻止了默认提交，改为跳转到登录页(liu) -->
+                        <form onsubmit="event.preventDefault(); alert('注册功能演示：注册成功！'); switchPage('liu');">
+                            <h4>加入粤绣传承社区</h4>
+                            <label>用户名：</label>
+                            <input type="text" placeholder="请输入您的用户名" required>
+                            <label>手机号：</label>
+                            <input type="id" placeholder="请输入手机号" required>
+                            <label>密码：</label>
+                            <input type="password" placeholder="设置密码" required>
+                            
+                            <div class="sousuo">
+                                <input type="submit" value="立即注册">
+                            </div>
+                            <p style="padding: 20px 0; text-align: center;">
+                                已有账号？<a onclick="switchPage('liu')" style="color: #A52A2A; cursor: pointer;">立即登录</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. 登录 (liu) 内容 -->
+    <div id="page-liu" class="page-section">
+        <div class="san">
+            <div class="main">
+                <div class="san1">
+                    <div class="zhuce">
+                         <!-- 这里的 onsubmit 阻止了默认提交，改为跳转到首页(index) -->
+                        <form onsubmit="event.preventDefault(); alert('登录功能演示：欢迎回来！'); switchPage('index');">
+                            <h4>会员登录</h4>
+                            <label>账号：</label>
+                            <input type="text" placeholder="请输入用户名/手机号">
+                            <label>密码：</label>
+                            <input type="password">
+                            
+                            <div class="sousuo">
+                                <input type="submit" value="立即登录">
+                            </div>
+                            <p style="padding: 20px 0; text-align: center;">
+                                没有账号？<a onclick="switchPage('wu')" style="color: #A52A2A; cursor: pointer;">立即注册</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="foter">
+        <div class="main">
+            <div class="foter1">
+                <p>版权所有 © 粤绣非遗文化传承 | 弘扬中华优秀传统文化</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 核心功能脚本 -->
+    <script>
+        function switchPage(pageId) {
+            // 1. 隐藏所有页面区域
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            // 2. 显示目标页面区域
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            // 3. 更新导航栏高亮
+            const navLinks = document.querySelectorAll('.nav a');
+            navLinks.forEach(link => link.classList.remove('active'));
+            
+            const activeNav = document.getElementById('nav-' + pageId);
+            if (activeNav) {
+                activeNav.classList.add('active');
+            }
+            
+            // 4. 滚动到顶部
+            window.scrollTo(0, 0);
+        }
+
+        // 初始化：默认显示首页
+        document.addEventListener('DOMContentLoaded', () => {
+            switchPage('index');
+        });
+    </script>
+</body>
+</html>

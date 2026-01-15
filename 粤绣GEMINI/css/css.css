@@ -1,0 +1,502 @@
+﻿/*通用类*/
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	min-width: 1200px;
+	margin: 0 auto;
+	font-size: 14px;
+	background: #fff;
+	text-align: justify;
+	color: #000;
+	font-family: "Microsoft YaHei", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-weight: 500;
+}
+
+img {
+	border: none;
+	display: block; 
+	width: 100%;
+	object-fit: cover;
+}
+
+a {
+	cursor: pointer;
+	color: #000;
+	text-decoration: none;
+	outline: none;
+	transition: all 0.3s;
+}
+
+a:hover {
+	color: #A52A2A;
+}
+
+ul {
+	list-style-type: none;
+}
+
+em {
+	font-style: normal;
+}
+
+.lt {
+	float: left;
+}
+
+.rt {
+	float: right;
+}
+
+div.clear {
+	font: 0px Arial;
+	line-height: 0;
+	height: 0;
+	overflow: hidden;
+	clear: both;
+}
+
+.clearfix:after {
+	content: "";
+	display: block;
+	clear: both;
+	visibility: hidden;
+	line-height: 0;
+	height: 0;
+}
+
+/*公用CSS 开始*/
+.main {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+.banner1 img {
+	width: 100%;
+	height: 500px; /* 固定高度，美观 */
+	display: block;
+}
+
+.head1 {
+	width: 100%;
+}
+
+.nav {
+	width: 100%;
+	height: 60px;
+	background-color: #000000;
+}
+
+.nav ul li {
+	width: 16.6%; /* 适配6个菜单项 */
+	float: left;
+	height: 60px;
+}
+
+.nav ul li a {
+	display: block;
+	line-height: 60px;
+	text-align: center;
+	color: #FFFFFF;
+	font-size: 20px;
+}
+
+.nav ul li a:hover {
+	color: #fff;
+	background-color: #A52A2A;
+}
+
+.nav ul li a.hover {
+	color: #fff;
+	background-color: #A52A2A;
+}
+
+/* 首页 index.html */
+.centen1 {
+	margin: 30px 0;
+}
+
+.centen1 h3 {
+	font-size: 22px;
+	height: 45px;
+	background-color: #A52A2A;
+	color: #FFFFFF;
+	line-height: 45px;
+	padding-left: 20px;
+}
+
+.centen1 ul li {
+	width: 25%;
+	float: left;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+.centen1 ul li img {
+	width: 100%;
+	height: 250px;
+	margin-bottom: 10px;
+}
+
+.centen1 ul li h4 {
+	text-align: center;
+	margin: 10px 0;
+	font-size: 20px;
+	font-weight: bold;
+	color: #A52A2A;
+}
+
+.centen1 ul li p {
+	font-size: 14px;
+	line-height: 24px;
+	color: #666;
+}
+
+.pic1 {
+	margin: 20px 0;
+}
+
+.pic1 h3 {
+	font-size: 22px;
+	height: 45px;
+	background-color: #000000;
+	color: #FFFFFF;
+	line-height: 45px;
+	padding-left: 20px;
+}
+
+.pic1 ul li {
+	width: 33.33%;
+	float: left;
+	padding: 10px;
+	box-sizing: border-box;
+	margin-top: 20px;
+}
+
+.pic1 ul li img {
+	width: 100%;
+	height: 260px;
+	transition: transform 0.3s;
+}
+.pic1 ul li img:hover{
+	transform: scale(1.02);
+}
+
+.foter {
+	background-color: #000000;
+	color: #FFFFFF;
+	height: 80px;
+	margin-top: 40px;
+}
+
+.foter1 p {
+	text-align: center;
+	line-height: 80px;
+	font-size: 16px;
+}
+
+/* 二级页面通用标题 */
+.biaoti {
+	display: inline-block;
+	background: #A52A2A;
+	color: #fff;
+	margin: 20px 0;
+	border-radius: 5px;
+	padding: 0 20px;
+}
+
+.biaoti h3 {
+	padding: 10px 0;
+	font-size: 18px;
+}
+
+/* 工艺特点 er.html */
+.con_2 ul li {
+	width: 33.33%;
+	float: left;
+	padding: 0 15px;
+}
+
+.con_2 ul li img {
+	width: 100%;
+	height: 240px;
+}
+
+.con_2 ul li h3 {
+	text-align: center;
+	margin: 15px 0;
+	font-weight: bold;
+	color: #333;
+}
+
+.con_2 ul li>div {
+	border: 1px solid #eee;
+	min-height: 480px;
+	padding: 15px;
+	box-sizing: border-box;
+	background: #fff;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.con_2 ul li p {
+	line-height: 25px;
+	margin: 10px 0;
+	color: #666;
+}
+
+.con_3 ul li {
+	width: 50%;
+	float: left;
+	padding: 20px;
+}
+
+.con_3 ul li>div {
+	padding: 5px;
+	box-sizing: border-box;
+}
+
+.con_3 ul li>div .img {
+	width: 45%;
+	float: left;
+}
+
+.con_3 ul li>div .wenzi {
+	width: 55%;
+	float: left;
+	padding: 0 20px;
+}
+
+.con_3 img {
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+}
+
+.con_3 p {
+	font-size: 15px;
+	line-height: 24px;
+	color: #555;
+}
+
+.video {
+	width: 45%;
+	float: left;
+	padding: 10px;
+}
+.video img{width: 100%;}
+.texty {
+	padding: 20px;
+	background: #f9f9f9;
+}
+
+.texty h1 {
+	margin-bottom: 20px;
+	text-align: center;
+	color: #A52A2A;
+}
+
+.texty p {
+	line-height: 30px;
+	font-size: 16px;
+	text-indent: 2em;
+}
+
+/* 刺绣创新 san.html */
+.qicai1 h3 {
+	font-size: 28px;
+	font-weight: bold;
+	margin-top: 30px;
+	border-bottom: 2px solid #A52A2A;
+	padding-bottom: 10px;
+	margin-bottom: 30px;
+}
+
+.qicai1 .neirong ul li {
+	margin-top: 40px;
+	border-bottom: 1px dashed #ddd;
+	padding-bottom: 30px;
+}
+
+.qicai1 .neirong ul li .left {
+	width: 25%;
+	float: left;
+}
+
+.qicai1 .neirong ul li .left img {
+	width: 100%;
+	height: 240px;
+	border-radius: 4px;
+}
+
+.qicai1 .neirong ul li .right {
+	width: 75%;
+	float: left;
+	padding-left: 30px;
+}
+
+.qicai1 .neirong ul li .right h4 {
+	font-size: 24px;
+	color: #A52A2A;
+	margin-bottom: 15px;
+}
+
+.qicai1 .neirong ul li .right p {
+	font-size: 16px;
+	line-height: 30px;
+	color: #444;
+}
+
+/* 刺绣传承 si.html */
+.ly1, .ly2 {
+	margin-top: 60px;
+	display: flex;
+	align-items: center;
+}
+
+.ly1 .left {
+	width: 45%;
+	float: left;
+	text-align: center;
+}
+
+.ly1 .left img {
+	width: 90%;
+	border-radius: 5px;
+	box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+.ly1 .right {
+	width: 55%;
+	float: left;
+	padding-left: 40px;
+}
+
+.ly1 .right h3 {
+	font-size: 26px;
+	font-weight: bold;
+	color: #A52A2A;
+	border-left: 5px solid #000;
+	padding-left: 15px;
+	margin-bottom: 20px;
+}
+
+.ly1 .right p {
+	font-size: 16px;
+	line-height: 32px;
+	color: #333;
+}
+
+.ly2 .left {
+	width: 55%;
+	float: left;
+	padding-right: 40px;
+	padding-left: 20px;
+}
+
+.ly2 .left h3 {
+	font-size: 26px;
+	font-weight: bold;
+	color: #A52A2A;
+	border-left: 5px solid #000;
+	padding-left: 15px;
+	margin-bottom: 20px;
+}
+
+.ly2 .left p {
+	font-size: 16px;
+	line-height: 32px;
+	color: #333;
+}
+
+.ly2 .right {
+	width: 45%;
+	float: left;
+	text-align: center;
+}
+
+.ly2 .right img {
+	width: 90%;
+	border-radius: 5px;
+	box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* 注册登录 wu.html liu.html */
+.san {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 80px 0;
+    /* 请确保下方 url() 中的路径是正确的图片路径 */
+    background: url('你的图片文件名.jpg') no-repeat center;
+    background-size: cover;
+}
+
+.san1 h3 {
+	background-color: #7AB7E5;
+	padding: 10px 0;
+	font-size: 28px;
+	font-weight: bold;
+	padding-left: 20px;
+}
+
+.zhuce {
+	width: 500px;
+	margin: 0 auto;
+	background-color: rgba(255,255,255,0.95);
+	padding: 40px;
+	border-radius: 8px;
+	box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.zhuce h4 {
+	text-align: center;
+	font-size: 24px;
+	margin-bottom: 30px;
+	color: #A52A2A;
+}
+
+.zhuce form label {
+	display: block;
+	margin-top: 15px;
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.zhuce form input[type="text"], 
+.zhuce form input[type="password"],
+.zhuce form input[type="id"] {
+	width: 100%;
+	height: 40px;
+	margin-top: 8px;
+	border: 1px solid #ccc;
+	padding: 0 10px;
+	border-radius: 4px;
+}
+
+.zhuce form .sousuo {
+	text-align: center;
+	margin-top: 30px;
+}
+
+.zhuce form .sousuo input {
+	width: 100%;
+	height: 45px;
+	background: #A52A2A;
+	color: #fff;
+	border: none;
+	font-size: 18px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.zhuce form .sousuo input:hover {
+	background: #8B0000;
+}
